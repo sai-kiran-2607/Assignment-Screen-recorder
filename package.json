@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@ffmpeg/util": "^0.12.1",
+    "nanoid": "^5.0.4",
     "next": "16.1.2",
     "react": "19.2.3",
     "react-dom": "19.2.3"
